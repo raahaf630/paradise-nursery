@@ -1,0 +1,119 @@
+/* ===== Global ===== */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #222;
+}
+
+.app-container {
+  position: relative;
+  min-height: 100vh;
+}
+
+/* ===== Landing page ===== */
+.landing-page {
+  position: relative;
+  min-height: 100vh;
+  transition: opacity 0.4s ease;
+}
+
+.landing-page.fade-out {
+  display: none;
+}
+
+/* Background image for the landing page */
+.background-image {
+  position: absolute;
+  inset: 0;
+  background-image:
+    linear-gradient(rgba(0, 40, 20, 0.55), rgba(0, 40, 20, 0.55)),
+    url('https://images.unsplash.com/photo-1416879595882-3373a0480b5b?auto=format&fit=crop&w=1600&q=80');
+  background-color: #1f5130; /* shown if the image cannot load */
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  z-index: 0;
+}
+
+.content {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-around;
+  gap: 2rem;
+  min-height: 100vh;
+  padding: 2rem 5%;
+  color: #fff;
+}
+
+.landing_content {
+  flex: 1 1 340px;
+  text-align: center;
+}
+
+.landing_content h1 {
+  font-size: 2.8rem;
+  margin: 0 0 1rem;
+}
+
+.landing_content p {
+  font-size: 1.3rem;
+  margin: 1rem 0 2rem;
+}
+
+.divider {
+  width: 90px;
+  height: 4px;
+  margin: 0 auto;
+  background: #8bd17c;
+  border-radius: 2px;
+}
+
+.get-started-button {
+  padding: 0.9rem 2.4rem;
+  font-size: 1.15rem;
+  font-weight: 600;
+  color: #fff;
+  background: #2e8b3d;
+  border: none;
+  border-radius: 30px;
+  cursor: pointer;
+  transition: background 0.3s, transform 0.2s;
+}
+
+.get-started-button:hover {
+  background: #3fa84f;
+  transform: translateY(-2px);
+}
+
+.aboutus_container {
+  flex: 1 1 340px;
+  max-width: 560px;
+}
+
+.about-us {
+  padding: 1.5rem 2rem;
+  background: rgba(255, 255, 255, 0.14);
+  border-radius: 14px;
+  backdrop-filter: blur(4px);
+  line-height: 1.6;
+}
+
+.about-us h2 {
+  margin-top: 0;
+}
+
+/* ===== Product list wrapper ===== */
+.product-list-container {
+  display: none;
+}
+
+.product-list-container.visible {
+  display: block;
+}

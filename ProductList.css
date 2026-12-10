@@ -1,0 +1,148 @@
+/* ===== Navbar ===== */
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 5%;
+  background-color: #4caf50;
+  color: #fff;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+}
+
+.navbar-brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  cursor: pointer;
+}
+
+.brand-logo {
+  font-size: 2.2rem;
+}
+
+.brand-title {
+  margin: 0;
+  font-size: 1.4rem;
+}
+
+.brand-tagline {
+  font-size: 0.85rem;
+}
+
+.navbar-links {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+}
+
+.navbar-links a {
+  color: #fff;
+  font-size: 1.15rem;
+  text-decoration: none;
+}
+
+.navbar-links a:hover {
+  text-decoration: underline;
+}
+
+.cart-link {
+  position: relative;
+  display: inline-flex;
+}
+
+.cart_quantity_count {
+  position: absolute;
+  top: 8px;
+  left: 0;
+  right: 0;
+  text-align: center;
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: #fff;
+  pointer-events: none;
+}
+
+/* ===== Product grid ===== */
+.product-grid {
+  padding: 20px 5% 40px;
+}
+
+.plant_heading {
+  margin: 30px 0 16px;
+  text-align: center;
+  color: #2e7d32;
+}
+
+.product-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 24px;
+}
+
+.product-card {
+  width: 240px;
+  padding: 16px;
+  text-align: center;
+  background: #fff;
+  border: 1px solid #e3e3e3;
+  border-radius: 12px;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.product-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.15);
+}
+
+.product-image {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.product-title {
+  margin-top: 10px;
+  font-size: 1.2rem;
+  font-weight: 700;
+}
+
+.product-description {
+  min-height: 60px;
+  margin: 8px 0;
+  font-size: 0.9rem;
+  color: #555;
+}
+
+.product-price {
+  margin-bottom: 10px;
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: #2e7d32;
+}
+
+.product-button {
+  width: 100%;
+  padding: 10px;
+  font-size: 1rem;
+  color: #fff;
+  background: #4caf50;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.product-button:hover:not(:disabled) {
+  background: #388e3c;
+}
+
+.product-button:disabled,
+.product-button.added-to-cart {
+  background: #9e9e9e;
+  cursor: not-allowed;
+}
